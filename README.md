@@ -23,3 +23,7 @@ some places in original avrlib waiting to be improved or rewritten. So with all
 the respect to Pascal Stang, author of original library, I decided to start
 AVRliberty to let present day developers to cooperate while maintaining and
 expanding AVRlib.
+
+---
+
+Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this saved you some time, you can [buy me a coffee](https://ko-fi.com/dreamiurg).
